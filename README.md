@@ -60,7 +60,7 @@ The notebook explores survival rate against:
 
 1. Clone this repository
    ```bash
-   git clone https://github.com/<your-username>/titanic-survival-analysis.git
+   git clone https://github.com/<Krishno-7982>/titanic-survival-analysis.git
    cd titanic-survival-analysis
    ```
 2. Install dependencies
